@@ -44,30 +44,30 @@ export function Footer() {
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold">Quick Links</h3>
+            <h3 className="text-lg font-semibold text-white">Quick Links</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/shop" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/shop" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Shop All
                 </Link>
               </li>
               <li>
-                <Link href="/collections" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/collections" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Collections
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/about" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/gallery" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Gallery
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/blog" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Fashion Blog
                 </Link>
               </li>
@@ -76,30 +76,30 @@ export function Footer() {
 
           {/* Customer Service */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold">Customer Service</h3>
+            <h3 className="text-lg font-semibold text-white">Customer Service</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/contact" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/contact" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Contact Us
                 </Link>
               </li>
               <li>
-                <Link href="/shipping" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/shipping" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Shipping Info
                 </Link>
               </li>
               <li>
-                <Link href="/returns" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/returns" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Returns & Exchanges
                 </Link>
               </li>
               <li>
-                <Link href="/size-guide" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/size-guide" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   Size Guide
                 </Link>
               </li>
               <li>
-                <Link href="/faq" className="text-background/70 hover:text-secondary transition-colors">
+                <Link href="/faq" className="text-background/70 hover:text-secondary transition-colors text-muted-foreground">
                   FAQ
                 </Link>
               </li>
@@ -108,21 +108,21 @@ export function Footer() {
 
           {/* Contact Info */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold">Get In Touch</h3>
+            <h3 className="text-lg font-semibold text-white">Get In Touch</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-secondary flex-shrink-0 mt-0.5" />
-                <span className="text-background/70 leading-relaxed">
+                <span className="text-background/70 leading-relaxed text-muted-foreground">
                   123 Fashion Street, Victoria Island, Lagos, Nigeria
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-secondary flex-shrink-0" />
-                <span className="text-background/70">+234 800 123 4567</span>
+                <span className="text-background/70 text-muted-foreground">+234 800 123 4567</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-secondary flex-shrink-0" />
-                <span className="text-background/70">info@asoheritage.com</span>
+                <span className="text-background/70 text-muted-foreground">info@asoheritage.com</span>
               </li>
             </ul>
           </div>

@@ -45,11 +45,11 @@ export function Hero() {
   }
 
   return (
-    <section className="relative min-h-[90vh] bg-black overflow-hidden">
+    <section className="relative min-h-screen bg-black overflow-hidden">
       <div className="container mx-auto px-4 h-full">
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 min-h-[90vh] items-center py-12">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 min-h-screen items-center py-12">
           {/* LEFT SIDE - CAROUSEL WITH TEXT */}
-          <div className="relative h-[600px] lg:h-[700px]">
+          <div className="relative h-[500px] lg:h-[600px]">
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentSlide}
