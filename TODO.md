@@ -1,13 +1,12 @@
-# TODO List for Navbar and Footer Updates
+# Login and Register UI Implementation
 
-- [ ] Update components/header.tsx: Replace text logo with image logo (placeholder-logo.svg) and add scroll effect to change background color and add border-bottom when scrolled down.
-- [ ] Update components/footer.tsx: Fix color visibility for headings "Quick Links", "Customer Service", "Get In Touch" by adding text-white class.
-- [ ] Run development server to test the scroll effect and footer visibility.
-- [ ] Verify logo displays correctly and scroll behavior works as expected.
+## Tasks
+- [ ] Create login page at app/login/page.tsx with form, validation, and logging
+- [ ] Create register page at app/register/page.tsx with form, validation, and logging
+- [ ] Update header.tsx to link User icon to /login
+- [ ] Add toast notifications for form submissions
+- [ ] Test the UI by running dev server
 
-# TODO List for Cart Functionality Implementation
-
-- [x] Create app/cart/page.tsx: Modern cart page with item display, quantity controls, remove buttons, total, and checkout.
-- [x] Update components/header.tsx: Make cart icon a Link to /cart.
-- [x] Test cart functionality by adding items and viewing/managing cart.
-- [x] Run dev server to verify modern and attractive design.
+## Completed
+- [x] Analyzed project structure and existing components
+- [x] Planned the implementation with separate pages

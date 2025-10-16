@@ -11,10 +11,10 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Olalekan Award - Premium Nigerian Native Wear",
+  title: "Olalekan Aweda- Premium Nigerian Native Wear",
   description:
     "Discover authentic Nigerian traditional attire - Agbada, Ankara, Kaftan, and more. Modern elegance meets cultural heritage.",
-  generator: "v0.app",
+  generator: "",
 }
 
 export default function RootLayout({

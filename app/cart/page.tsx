@@ -159,9 +159,11 @@ export default function CartPage() {
                       Continue Shopping
                     </Button>
                   </Link>
-                  <Button className="flex-1 bg-primary hover:bg-primary/90 hover:scale-105 transition-all duration-200">
-                    Proceed to Checkout
-                  </Button>
+                  <Link href="/checkout" className="flex-1">
+                    <Button className="w-full bg-primary hover:bg-primary/90 hover:scale-105 transition-all duration-200">
+                      Proceed to Checkout
+                    </Button>
+                  </Link>
                 </div>
               </div>
             </CardContent>

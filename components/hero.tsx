@@ -9,19 +9,19 @@ const heroSlides = [
   {
     title: "Tradition Meets Elegance",
     subtitle: "Authentic Nigerian native wear",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ola1-CE5gU7SLaoMAQuR0a63qejzvcQ3Ng0.jpg",
+    image: "/ola1.jpg",
     cta: "Explore Collections",
   },
   {
     title: "Royal Agbada Collection",
     subtitle: "Cultural heritage & style",
-    image: "/nigerian-agbada-royal-blue-traditional-wear.jpg",
+    image: "/ola2.jpg",
     cta: "Shop Agbada",
   },
   {
     title: "Premium Ankara Designs",
     subtitle: "Expert craftsmanship",
-    image: "/ankara-kaftan-colorful-nigerian-fashion.jpg",
+    image: "/ola11.jpg",
     cta: "View Ankara",
   },
 ]
@@ -196,7 +196,7 @@ export function Hero() {
               className="absolute top-0 right-0 w-[70%] h-[55%] rounded-2xl overflow-hidden border-4 border-primary/30 shadow-2xl"
             >
               <img
-                src="/nigerian-agbada-royal-blue-traditional-wear.jpg"
+                src="/ola3.jpg"
                 alt="Nigerian Traditional Wear"
                 className="w-full h-full object-cover"
               />
@@ -211,7 +211,7 @@ export function Hero() {
               className="absolute bottom-0 left-0 w-[70%] h-[55%] rounded-2xl overflow-hidden border-4 border-secondary/30 shadow-2xl"
             >
               <img
-                src="/ankara-kaftan-colorful-nigerian-fashion.jpg"
+                src="/ola14.jpg"
                 alt="Agbada Collection"
                 className="w-full h-full object-cover"
               />
