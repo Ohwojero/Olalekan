@@ -49,7 +49,7 @@ export function Hero() {
       <div className="container mx-auto px-4 h-full">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 min-h-screen items-center py-12">
           {/* LEFT SIDE - CAROUSEL WITH TEXT */}
-          <div className="relative h-[500px] lg:h-[600px]">
+          <div className="relative h-[500px] lg:h-[700px]">
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentSlide}
