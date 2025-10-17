@@ -8,7 +8,7 @@ const testimonials = [
   {
     name: "Chukwudi Okafor",
     role: "Business Executive",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ola1-CE5gU7SLaoMAQuR0a63qejzvcQ3Ng0.jpg",
+    image: "ola12.jpg",
     rating: 5,
     text: "The quality and craftsmanship are exceptional. I wore my Agbada to a wedding and received countless compliments. Truly authentic Nigerian fashion!",
   },

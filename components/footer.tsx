@@ -122,7 +122,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-secondary flex-shrink-0" />
-                <span className="text-background/70 text-muted-foreground">info@asoheritage.com</span>
+                <span className="text-background/70 text-muted-foreground">info@olalekanaweda.com</span>
               </li>
             </ul>
           </div>

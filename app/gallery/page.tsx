@@ -10,7 +10,7 @@ import { useCart } from "@/lib/cart-context"
 const galleryImages = [
   {
     id: 1,
-    src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ola1-CE5gU7SLaoMAQuR0a63qejzvcQ3Ng0.jpg",
+    src: "/ola12.jpg",
     alt: "Traditional Nigerian Attire",
     category: "Featured",
     name: "Premium Traditional Set",
@@ -18,7 +18,7 @@ const galleryImages = [
   },
   {
     id: 2,
-    src: "/nigerian-agbada-royal-blue-traditional-wear.jpg",
+    src: "/ola25.jpg",
     alt: "Royal Agbada",
     category: "Agbada",
     name: "Royal Blue Agbada",
@@ -26,7 +26,7 @@ const galleryImages = [
   },
   {
     id: 3,
-    src: "/ankara-kaftan-colorful-nigerian-fashion.jpg",
+    src: "/ola24.jpg",
     alt: "Ankara Kaftan",
     category: "Ankara",
     name: "Ankara Kaftan Deluxe",
@@ -34,7 +34,7 @@ const galleryImages = [
   },
   {
     id: 4,
-    src: "/aso-oke-traditional-nigerian-wedding-attire.jpg",
+    src: "/ola23.jpg",
     alt: "Aso-Oke Wedding",
     category: "Wedding",
     name: "Aso-Oke Wedding Set",
@@ -42,7 +42,7 @@ const galleryImages = [
   },
   {
     id: 5,
-    src: "/nigerian-senator-style-traditional-wear.jpg",
+    src: "/ola9.jpg",
     alt: "Senator Style",
     category: "Senator",
     name: "Senator Style Premium",
@@ -50,7 +50,7 @@ const galleryImages = [
   },
   {
     id: 6,
-    src: "/lace-agbada-nigerian-traditional-luxury.jpg",
+    src: "/ola1.jpg",
     alt: "Lace Agbada",
     category: "Luxury",
     name: "Luxury Lace Agbada",
@@ -58,7 +58,7 @@ const galleryImages = [
   },
   {
     id: 7,
-    src: "/ankara-suit-modern-nigerian-fashion.jpg",
+    src: "/ola2.jpg",
     alt: "Ankara Suit",
     category: "Ankara",
     name: "Modern Ankara Suit",
@@ -66,7 +66,7 @@ const galleryImages = [
   },
   {
     id: 8,
-    src: "/traditional-kaftan-nigerian-wear.jpg",
+    src: "/ola17.jpg",
     alt: "Traditional Kaftan",
     category: "Kaftan",
     name: "Traditional Kaftan",
@@ -74,7 +74,7 @@ const galleryImages = [
   },
   {
     id: 9,
-    src: "/embroidered-agbada-luxury-nigerian.jpg",
+    src: "/ola10.jpg",
     alt: "Embroidered Agbada",
     category: "Luxury",
     name: "Embroidered Luxury Agbada",

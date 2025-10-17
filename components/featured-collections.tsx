@@ -9,19 +9,19 @@ const collections = [
   {
     title: "Agbada Collection",
     description: "Majestic flowing robes for special occasions",
-    image: "/nigerian-agbada-traditional-wear-elegant.jpg",
+    image: "/aso-oke-traditional-nigerian-wedding-attire.jpg",
     color: "from-primary/20 to-primary/5",
   },
   {
     title: "Ankara Styles",
     description: "Vibrant prints and modern cuts",
-    image: "/ankara-fabric-nigerian-fashion-colorful.jpg",
+    image: "/nigerian-senator-style-traditional-wear.jpg",
     color: "from-secondary/20 to-secondary/5",
   },
   {
     title: "Kaftan Elegance",
     description: "Comfortable luxury for everyday wear",
-    image: "/nigerian-kaftan-traditional-clothing-elegant.jpg",
+    image: "ola23.jpg",
     color: "from-primary/20 to-primary/5",
   },
 ]

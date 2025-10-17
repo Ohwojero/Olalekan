@@ -220,7 +220,7 @@ export default function ContactPage() {
                   <CardContent className="p-0">
                     <div className="aspect-[4/3] bg-muted relative">
                       <img
-                        src="/modern-fashion-showroom-interior.jpg"
+                        src="/ola16.jpg"
                         alt="Showroom Location"
                         className="w-full h-full object-cover"
                       />
