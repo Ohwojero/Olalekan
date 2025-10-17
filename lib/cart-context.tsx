@@ -5,7 +5,7 @@ import { createContext, useContext, useState, type ReactNode } from "react"
 export interface CartItem {
   id: number
   name: string
-  price: string
+  price: number
   priceNumber: number
   image: string
   category: string

@@ -104,7 +104,7 @@ export default function ShopPage() {
     addToCart({
       id: product.id,
       name: product.name,
-      price: product.price,
+      price: product.priceNumber,
       priceNumber: product.priceNumber,
       image: product.image,
       category: product.category,
